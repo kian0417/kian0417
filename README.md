@@ -1,0 +1,44 @@
+Open-source contributions made from this account. Every line links to the public record.
+
+### Security advisories, credited as reporter
+
+| Project | Issue | Severity | Advisory |
+| --- | --- | --- | --- |
+| [Hono](https://github.com/honojs/hono) | `mount()` could forward a path that bypasses middleware scoped inside the mount prefix | Moderate, CVE-2026-126357 | [GHSA-4m76-xfj5-7975](https://github.com/advisories/GHSA-4m76-xfj5-7975) |
+| [fastify](https://github.com/fastify/fastify) | Header validation bypass through case-sensitive `propertyNames` | Low, CVE-2026-107832 | [GHSA-389g-gv7q-r4x8](https://github.com/advisories/GHSA-389g-gv7q-r4x8) |
+| [YesWiki](https://github.com/YesWiki/yeswiki) | The Bazar `voir_fiche` view showed read-restricted entries to anonymous users | High, CVSS 7.5 | [GHSA-v7x8-272j-56p6](https://github.com/YesWiki/yeswiki/security/advisories/GHSA-v7x8-272j-56p6) |
+| [YesWiki](https://github.com/YesWiki/yeswiki) | Reflected XSS in the same view through the `id_fiche` parameter | Moderate, CVSS 6.1 | [GHSA-cm94-jvq7-gx6x](https://github.com/YesWiki/yeswiki/security/advisories/GHSA-cm94-jvq7-gx6x) |
+
+The Hono and fastify advisories credit several reporters.
+
+### Other reports
+
+- [spatie/browsershot](https://github.com/spatie/browsershot): URLs with a single-letter scheme such as `c://` were accepted, and Chrome on Windows treats those as a drive letter. The maintainer fixed it in [#997](https://github.com/spatie/browsershot/pull/997) and credited the report in the [5.5.3 release notes](https://github.com/spatie/browsershot/releases/tag/5.5.3).
+
+### Merged security fixes
+
+| Project | Fix | Pull request |
+| --- | --- | --- |
+| [FastAdmin](https://github.com/fastadminnet/fastadmin) | Apply the data-limit scope to backend import, as edit and delete already do, so records outside an administrator's scope cannot be overwritten | [#91](https://github.com/fastadminnet/fastadmin/pull/91) |
+| [FastAdmin](https://github.com/fastadminnet/fastadmin) | Regenerate the session ID after administrator authentication | [#88](https://github.com/fastadminnet/fastadmin/pull/88) |
+| [FastAdmin](https://github.com/fastadminnet/fastadmin) | Stop delegated administrators from changing which record an update writes to by sending primary-key fields | [#87](https://github.com/fastadminnet/fastadmin/pull/87) |
+| [FastAdmin](https://github.com/fastadminnet/fastadmin) | Escape attachment fields where they are rendered, to stop the stored XSS tracked as CVE-2024-7453 (that CVE was reported by someone else) | [#86](https://github.com/fastadminnet/fastadmin/pull/86) |
+
+### Merged bug fixes
+
+| Project | Fix | Pull request |
+| --- | --- | --- |
+| [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | `TYPE()` no longer reports text that starts with `#` but is not an error value as an error | [#5172](https://github.com/PHPOffice/PhpSpreadsheet/pull/5172) |
+| [league/csv](https://github.com/thephpleague/csv) | Apply the header to the record read by the inferred positional methods | [#633](https://github.com/thephpleague/csv/pull/633) |
+| [Backpack CRUD](https://github.com/Laravel-Backpack/CRUD) | List widgets no longer appear before the page heading | [#6108](https://github.com/Laravel-Backpack/CRUD/pull/6108) |
+| [EasyAdminBundle](https://github.com/EasyCorp/EasyAdminBundle) | Fix CSP styling for file type icons | [#7972](https://github.com/EasyCorp/EasyAdminBundle/pull/7972) |
+| [Orchid](https://github.com/orchidsoftware/platform) | Restore the route action after screen implicit binding | [#3276](https://github.com/orchidsoftware/platform/pull/3276) |
+
+### Reviews
+
+- [symfony/symfony #69301](https://github.com/symfony/symfony/pull/69301#pullrequestreview-6312406553): tested a Mime bug fix locally and reported one behavior change, with a suggested correction.
+
+### Notes
+
+- For scale, downloads in the 30 days to 2026-12-11: hono 501 million and fastify 104 million on npm; PhpSpreadsheet 20 million and league/csv 13 million on Packagist.
+- Last updated 2026-12-12.
