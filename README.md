@@ -8,8 +8,9 @@ Open-source contributions made from this account. Every line links to the public
 | [fastify](https://github.com/fastify/fastify) | Header validation bypass through case-sensitive `propertyNames` | Low, CVE-2026-107832 | [GHSA-389g-gv7q-r4x8](https://github.com/advisories/GHSA-389g-gv7q-r4x8) |
 | [YesWiki](https://github.com/YesWiki/yeswiki) | The Bazar `voir_fiche` view showed read-restricted entries to anonymous users | High, CVSS 7.5 | [GHSA-v7x8-272j-56p6](https://github.com/YesWiki/yeswiki/security/advisories/GHSA-v7x8-272j-56p6) |
 | [YesWiki](https://github.com/YesWiki/yeswiki) | Reflected XSS in the same view through the `id_fiche` parameter | Moderate, CVSS 6.1 | [GHSA-cm94-jvq7-gx6x](https://github.com/YesWiki/yeswiki/security/advisories/GHSA-cm94-jvq7-gx6x) |
+| [MQTT.js](https://github.com/mqttjs/MQTT.js) | An MQTT 5 CONNACK with a repeated or cut-short Server Keep Alive threw out of the packet handler and ended the Node.js process | High, CVSS 8.7 (v4) | [GHSA-8x5f-r7g6-h43w](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-8x5f-r7g6-h43w) |
 
-The Hono and fastify advisories credit several reporters.
+The Hono, fastify and MQTT.js advisories credit several reporters. On the MQTT.js one, others reported the repeated property first; the report from this account added the cut-short variant.
 
 ### Other reports
 
