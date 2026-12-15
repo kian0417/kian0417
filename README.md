@@ -28,6 +28,7 @@ The Hono and fastify advisories credit several reporters.
 
 | Project | Fix | Pull request |
 | --- | --- | --- |
+| [Symfony](https://github.com/symfony/symfony) | ObjectMapper: a source object that references itself no longer gets the target being built when that property maps to another class, which threw a `TypeError` (the 8.1 check, backported to 7.4) | [#69368](https://github.com/symfony/symfony/pull/69368) |
 | [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | `TYPE()` no longer reports text that starts with `#` but is not an error value as an error | [#5172](https://github.com/PHPOffice/PhpSpreadsheet/pull/5172) |
 | [league/csv](https://github.com/thephpleague/csv) | Apply the header to the record read by the inferred positional methods | [#633](https://github.com/thephpleague/csv/pull/633) |
 | [Backpack CRUD](https://github.com/Laravel-Backpack/CRUD) | List widgets no longer appear before the page heading | [#6108](https://github.com/Laravel-Backpack/CRUD/pull/6108) |
@@ -41,4 +42,4 @@ The Hono and fastify advisories credit several reporters.
 ### Notes
 
 - For scale, downloads in the 30 days to 2026-12-11: hono 501 million and fastify 104 million on npm; PhpSpreadsheet 20 million and league/csv 13 million on Packagist.
-- Last updated 2026-12-12.
+- Last updated 2026-12-15.
