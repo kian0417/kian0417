@@ -9,6 +9,7 @@ Open-source contributions made from this account. Every line links to the public
 | [YesWiki](https://github.com/YesWiki/yeswiki) | The Bazar `voir_fiche` view showed read-restricted entries to anonymous users | High, CVSS 7.5 | [GHSA-v7x8-272j-56p6](https://github.com/YesWiki/yeswiki/security/advisories/GHSA-v7x8-272j-56p6) |
 | [YesWiki](https://github.com/YesWiki/yeswiki) | Reflected XSS in the same view through the `id_fiche` parameter | Moderate, CVSS 6.1 | [GHSA-cm94-jvq7-gx6x](https://github.com/YesWiki/yeswiki/security/advisories/GHSA-cm94-jvq7-gx6x) |
 | [MQTT.js](https://github.com/mqttjs/MQTT.js) | An MQTT 5 CONNACK with a repeated or cut-short Server Keep Alive threw out of the packet handler and ended the Node.js process | High, CVSS 8.7 (v4) | [GHSA-8x5f-r7g6-h43w](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-8x5f-r7g6-h43w) |
+| [TastyIgniter](https://github.com/tastyigniter/TastyIgniter) | Static page content was compiled as a Blade template when its cleaned HTML was empty, so staff allowed only to manage static pages could run PHP on the server | High, CVSS 7.2 | [GHSA-ph2r-c39q-gpc6](https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-ph2r-c39q-gpc6) |
 
 The Hono, fastify and MQTT.js advisories credit several reporters. On the MQTT.js one, others reported the repeated property first; the report from this account added the cut-short variant.
 
@@ -43,4 +44,4 @@ The Hono, fastify and MQTT.js advisories credit several reporters. On the MQTT.j
 ### Notes
 
 - For scale, downloads in the 30 days to 2026-12-11: hono 501 million and fastify 104 million on npm; PhpSpreadsheet 20 million and league/csv 13 million on Packagist.
-- Last updated 2026-12-15.
+- Last updated 2026-12-16.
