@@ -32,7 +32,7 @@ The Hono, fastify and MQTT.js advisories credit several reporters. On the MQTT.j
 | Project | Fix | Pull request |
 | --- | --- | --- |
 | [Carbon](https://github.com/CarbonPHP/carbon) | Unserializing a `CarbonPeriodImmutable` no longer loses its options, which dropped the last date of a period with an end date | [#180](https://github.com/CarbonPHP/carbon/pull/180) |
-| [django-import-export](https://github.com/django-import-export/django-import-export) | A numeric `0` in a many-to-many import cell now selects the object with primary key 0 instead of clearing the relation | [#2238](https://github.com/django-import-export/django-import-export/pull/2238) |
+| [django-import-export](https://github.com/django-import-export/django-import-export) | `ManyToManyWidget` no longer treats a numeric `0` in an import cell as empty, which cleared the relation; it is now looked up like any other value | [#2238](https://github.com/django-import-export/django-import-export/pull/2238) |
 | [Symfony](https://github.com/symfony/symfony) | ObjectMapper: a source object that references itself no longer gets the target being built when that property maps to another class, which threw a `TypeError` (the 8.1 check, backported to 7.4) | [#69368](https://github.com/symfony/symfony/pull/69368) |
 | [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | `TYPE()` no longer reports text that starts with `#` but is not an error value as an error | [#5172](https://github.com/PHPOffice/PhpSpreadsheet/pull/5172) |
 | [league/csv](https://github.com/thephpleague/csv) | Apply the header to the record read by the inferred positional methods | [#633](https://github.com/thephpleague/csv/pull/633) |
