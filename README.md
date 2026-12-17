@@ -10,6 +10,7 @@ Open-source contributions made from this account. Every line links to the public
 | [YesWiki](https://github.com/YesWiki/yeswiki) | Reflected XSS in the same view through the `id_fiche` parameter | Moderate, CVSS 6.1 | [GHSA-cm94-jvq7-gx6x](https://github.com/YesWiki/yeswiki/security/advisories/GHSA-cm94-jvq7-gx6x) |
 | [MQTT.js](https://github.com/mqttjs/MQTT.js) | An MQTT 5 CONNACK with a repeated or cut-short Server Keep Alive threw out of the packet handler and ended the Node.js process | High, CVSS 8.7 (v4) | [GHSA-8x5f-r7g6-h43w](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-8x5f-r7g6-h43w) |
 | [TastyIgniter](https://github.com/tastyigniter/TastyIgniter) | Static page content was compiled as a Blade template when its cleaned HTML was empty, so staff allowed only to manage static pages could run PHP on the server | High, CVSS 7.2 | [GHSA-ph2r-c39q-gpc6](https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-ph2r-c39q-gpc6) |
+| [sanitize-html](https://github.com/apostrophecms/apostrophe) | A backslash in a protocol-relative `src` such as `//evil.example\@www.youtube.com/embed/x` passed the iframe and script host allow-lists, although browsers resolve it to `evil.example`. Credited with two other reporters | Moderate, CVSS 4.7 | [GHSA-2pw5-vc84-pwrf](https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-2pw5-vc84-pwrf) |
 
 The Hono, fastify and MQTT.js advisories credit several reporters. On the MQTT.js one, others reported the repeated property first; the report from this account added the cut-short variant.
 
@@ -30,6 +31,8 @@ The Hono, fastify and MQTT.js advisories credit several reporters. On the MQTT.j
 
 | Project | Fix | Pull request |
 | --- | --- | --- |
+| [Carbon](https://github.com/CarbonPHP/carbon) | Unserializing a `CarbonPeriodImmutable` no longer loses its options, which dropped the last date of a period with an end date | [#180](https://github.com/CarbonPHP/carbon/pull/180) |
+| [django-import-export](https://github.com/django-import-export/django-import-export) | A numeric `0` in a many-to-many import cell now selects the object with primary key 0 instead of clearing the relation | [#2238](https://github.com/django-import-export/django-import-export/pull/2238) |
 | [Symfony](https://github.com/symfony/symfony) | ObjectMapper: a source object that references itself no longer gets the target being built when that property maps to another class, which threw a `TypeError` (the 8.1 check, backported to 7.4) | [#69368](https://github.com/symfony/symfony/pull/69368) |
 | [PhpSpreadsheet](https://github.com/PHPOffice/PhpSpreadsheet) | `TYPE()` no longer reports text that starts with `#` but is not an error value as an error | [#5172](https://github.com/PHPOffice/PhpSpreadsheet/pull/5172) |
 | [league/csv](https://github.com/thephpleague/csv) | Apply the header to the record read by the inferred positional methods | [#633](https://github.com/thephpleague/csv/pull/633) |
@@ -44,4 +47,4 @@ The Hono, fastify and MQTT.js advisories credit several reporters. On the MQTT.j
 ### Notes
 
 - For scale, downloads in the 30 days to 2026-12-11: hono 501 million and fastify 104 million on npm; PhpSpreadsheet 20 million and league/csv 13 million on Packagist.
-- Last updated 2026-12-16.
+- Last updated 2026-12-17.
