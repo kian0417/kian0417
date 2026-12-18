@@ -11,6 +11,7 @@ Open-source contributions made from this account. Every line links to the public
 | [MQTT.js](https://github.com/mqttjs/MQTT.js) | An MQTT 5 CONNACK with a repeated or cut-short Server Keep Alive threw out of the packet handler and ended the Node.js process | High, CVSS 8.7 (v4) | [GHSA-8x5f-r7g6-h43w](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-8x5f-r7g6-h43w) |
 | [TastyIgniter](https://github.com/tastyigniter/TastyIgniter) | Static page content was compiled as a Blade template when its cleaned HTML was empty, so staff allowed only to manage static pages could run PHP on the server | High, CVSS 7.2 | [GHSA-ph2r-c39q-gpc6](https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-ph2r-c39q-gpc6) |
 | [sanitize-html](https://github.com/apostrophecms/apostrophe) | A backslash in a protocol-relative `src` such as `//evil.example\@www.youtube.com/embed/x` passed the iframe and script host allow-lists, although browsers resolve it to `evil.example`. Credited with two other reporters | Moderate, CVSS 4.7 | [GHSA-2pw5-vc84-pwrf](https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-2pw5-vc84-pwrf) |
+| [Starlette](https://github.com/Kludex/starlette) | The multipart form parser decoded fields with a codec named by the client in the request's `charset` parameter, so `charset=punycode` let one request block the event loop for seconds to minutes. Credited with six other reporters | High, CVSS 7.5, CVE-2026-155725 | [GHSA-g2cf-gvmv-xqv6](https://github.com/Kludex/starlette/security/advisories/GHSA-g2cf-gvmv-xqv6) |
 
 The Hono, fastify and MQTT.js advisories credit several reporters. On the MQTT.js one, others reported the repeated property first; the report from this account added the cut-short variant.
 
@@ -47,4 +48,4 @@ The Hono, fastify and MQTT.js advisories credit several reporters. On the MQTT.j
 ### Notes
 
 - For scale, downloads in the 30 days to 2026-12-11: hono 501 million and fastify 104 million on npm; PhpSpreadsheet 20 million and league/csv 13 million on Packagist.
-- Last updated 2026-12-17.
+- Last updated 2026-12-19.
