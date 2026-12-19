@@ -19,6 +19,7 @@ The Hono, fastify and MQTT.js advisories credit several reporters. On the MQTT.j
 ### Other reports
 
 - [spatie/browsershot](https://github.com/spatie/browsershot): URLs with a single-letter scheme such as `c://` were accepted, and Chrome on Windows treats those as a drive letter. The maintainer fixed it in [#997](https://github.com/spatie/browsershot/pull/997) and credited the report in the [5.5.3 release notes](https://github.com/spatie/browsershot/releases/tag/5.5.3).
+- [openai/codex](https://github.com/openai/codex) — On a Windows laptop, Skydive failed to connect using the RTX 3070. Selecting the integrated AMD GPU for Skydive’s app ID restored the connection in [tests with two NVIDIA driver versions](https://github.com/openai/codex/issues/69354#issuecomment-7866311007).
 
 ### Merged security fixes
 
