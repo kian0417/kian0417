@@ -92,7 +92,7 @@ I’m one of several reporters on the Hono, Fastify, MQTT.js, sanitize-html, and
   <tbody>
     <tr>
       <td><strong><a href="https://github.com/CarbonPHP/carbon">Carbon</a></strong><br><a href="https://github.com/CarbonPHP/carbon/pull/180">#180</a></td>
-      <td>Preserved the final date when deserializing a <code>CarbonPeriod<wbr>Immutable</code>.</td>
+      <td>Preserved the final date when deserializing an immutable period.</td>
     </tr>
     <tr>
       <td><strong><a href="https://github.com/django-import-export/django-import-export">django-import-export</a></strong><br><a href="https://github.com/django-import-export/django-import-export/pull/2238">#2238</a></td>
