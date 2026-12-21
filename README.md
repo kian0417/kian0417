@@ -46,6 +46,10 @@ I contribute bug fixes, regression tests, and security reports to open-source pr
       <td><strong><a href="https://github.com/freescout-help-desk/freescout">FreeScout</a></strong><br>Moderate</td>
       <td>Incoming email could inject HTML attributes into links.<br><a href="https://github.com/freescout-help-desk/freescout/security/advisories/GHSA-q4m2-5wx9-mjw3">GHSA-q4m2-5wx9-mjw3</a></td>
     </tr>
+    <tr>
+      <td><strong><a href="https://github.com/phpseclib/phpseclib">phpseclib</a></strong><br>Moderate</td>
+      <td>Certificate validation could refetch an issuer URL without limit.<br><a href="https://github.com/phpseclib/phpseclib/security/advisories/GHSA-jqgg-pv58-7mjm">GHSA-jqgg-pv58-7mjm</a></td>
+    </tr>
   </tbody>
 </table>
 
