@@ -5,14 +5,14 @@ I contribute bug fixes, regression tests, and security reports to open-source pr
 | Project | Issue | Severity | Advisory |
 | --- | --- | --- | --- |
 | [Hono](https://github.com/honojs/hono) | Requests could bypass middleware under a mounted route | Moderate | [CVE-2026-126357](https://github.com/advisories/GHSA-4m76-xfj5-7975) |
-| [Fastify](https://github.com/fastify/fastify) | Case-sensitive `propertyNames` checks could miss disallowed headers | Low | [CVE-2026-107832](https://github.com/advisories/GHSA-389g-gv7q-r4x8) |
+| [Fastify](https://github.com/fastify/fastify) | Header casing could bypass `propertyNames` checks | Low | [CVE-2026-107832](https://github.com/advisories/GHSA-389g-gv7q-r4x8) |
 | [YesWiki](https://github.com/YesWiki/yeswiki) | Anonymous visitors could read restricted Bazar entries | High | [GHSA-v7x8-272j-56p6](https://github.com/YesWiki/yeswiki/security/advisories/GHSA-v7x8-272j-56p6) |
 | [YesWiki](https://github.com/YesWiki/yeswiki) | Reflected XSS in the Bazar entry view | Moderate | [GHSA-cm94-jvq7-gx6x](https://github.com/YesWiki/yeswiki/security/advisories/GHSA-cm94-jvq7-gx6x) |
-| [MQTT.js](https://github.com/mqttjs/MQTT.js) | A duplicate or truncated Server Keep Alive property could crash the MQTT 5 client | High | [GHSA-8x5f-r7g6-h43w](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-8x5f-r7g6-h43w) |
+| [MQTT.js](https://github.com/mqttjs/MQTT.js) | Invalid Server Keep Alive data could crash the MQTT 5 client | High | [GHSA-8x5f-r7g6-h43w](https://github.com/mqttjs/MQTT.js/security/advisories/GHSA-8x5f-r7g6-h43w) |
 | [TastyIgniter](https://github.com/tastyigniter/TastyIgniter) | Static page editors could run PHP on the server | High | [GHSA-ph2r-c39q-gpc6](https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-ph2r-c39q-gpc6) |
-| [sanitize-html](https://github.com/apostrophecms/apostrophe) | URL parsing differences let iframe and script sources bypass host restrictions | Moderate | [GHSA-2pw5-vc84-pwrf](https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-2pw5-vc84-pwrf) |
+| [sanitize-html](https://github.com/apostrophecms/apostrophe) | Iframe and script URLs could bypass host restrictions | Moderate | [GHSA-2pw5-vc84-pwrf](https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-2pw5-vc84-pwrf) |
 | [Starlette](https://github.com/Kludex/starlette) | Decoding multipart form fields could block the event loop | High | [CVE-2026-155725](https://github.com/Kludex/starlette/security/advisories/GHSA-g2cf-gvmv-xqv6) |
-| [FreeScout](https://github.com/freescout-help-desk/freescout) | Incoming email could inject HTML attributes into links in the conversation view | Moderate | [GHSA-q4m2-5wx9-mjw3](https://github.com/freescout-help-desk/freescout/security/advisories/GHSA-q4m2-5wx9-mjw3) |
+| [FreeScout](https://github.com/freescout-help-desk/freescout) | Incoming email could inject HTML attributes into links | Moderate | [GHSA-q4m2-5wx9-mjw3](https://github.com/freescout-help-desk/freescout/security/advisories/GHSA-q4m2-5wx9-mjw3) |
 
 I’m one of several reporters on the Hono, Fastify, MQTT.js, sanitize-html, and Starlette advisories. For MQTT.js, I reported the truncated property. Others had already reported the duplicate.
 
@@ -45,4 +45,4 @@ While [reviewing Symfony’s Mime fix in #69301](https://github.com/symfony/symf
 ### Other reports
 
 - [Browsershot](https://github.com/spatie/browsershot) accepted URLs that Chrome on Windows treated as local drive paths. The maintainer fixed this in [#997](https://github.com/spatie/browsershot/pull/997) and credited the report in the [5.5.3 release notes](https://github.com/spatie/browsershot/releases/tag/5.5.3).
-- On my Windows laptop, Skydive failed on the RTX 3070 with two different drivers. Setting its app ID to use integrated AMD graphics restored the connection. A [community guide](https://github.com/rntv97vbgg-rgb/skydive-windows-gpu-guide/blob/140bc17cb42770011c0013d38e8660e962dc48a6/README.md#L241-L249) cites the [results](https://github.com/openai/codex/issues/69354#issuecomment-7866311007) I posted in [openai/codex](https://github.com/openai/codex).
+- On my Windows laptop, Skydive failed to connect on the RTX 3070 with two different drivers. Setting its app ID to use integrated AMD graphics restored the connection. I shared the [test results](https://github.com/openai/codex/issues/69354#issuecomment-7866311007) in [openai/codex](https://github.com/openai/codex).
