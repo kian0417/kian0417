@@ -50,6 +50,14 @@ I contribute bug fixes, regression tests, and security reports to open-source pr
       <td><strong><a href="https://github.com/phpseclib/phpseclib">phpseclib</a></strong><br>Moderate</td>
       <td>Certificate validation could refetch an issuer URL without limit.<br><a href="https://github.com/phpseclib/phpseclib/security/advisories/GHSA-jqgg-pv58-7mjm">GHSA-jqgg-pv58-7mjm</a></td>
     </tr>
+    <tr>
+      <td><strong><a href="https://github.com/electerm/electerm">electerm</a></strong><br>High</td>
+      <td>Crafted remote file names could run commands on Windows.<br><a href="https://github.com/electerm/electerm/security/advisories/GHSA-pxv8-x75f-rf9r">GHSA-pxv8-x75f-rf9r</a></td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/thephpleague/commonmark">league/commonmark</a></strong><br>Moderate</td>
+      <td>Small Markdown documents could exhaust PHP’s memory limit.<br><a href="https://github.com/thephpleague/commonmark/security/advisories/GHSA-3jp3-hwvj-8g9p">GHSA-3jp3-hwvj-8g9p</a></td>
+    </tr>
   </tbody>
 </table>
 
