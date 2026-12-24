@@ -58,6 +58,14 @@ I contribute bug fixes, regression tests, and security reports to open-source pr
       <td><strong><a href="https://github.com/thephpleague/commonmark">league/commonmark</a></strong><br>Moderate</td>
       <td>Small Markdown documents could exhaust PHP’s memory limit.<br><a href="https://github.com/thephpleague/commonmark/security/advisories/GHSA-3jp3-hwvj-8g9p">GHSA-3jp3-hwvj-8g9p</a></td>
     </tr>
+    <tr>
+      <td><strong><a href="https://github.com/langroid/langroid">langroid</a></strong><br>High</td>
+      <td>Model-written pandas expressions could write files and run code.<br><a href="https://github.com/langroid/langroid/security/advisories/GHSA-r38g-q48g-gcwr">GHSA-r38g-q48g-gcwr</a></td>
+    </tr>
+    <tr>
+      <td><strong><a href="https://github.com/jhuckaby/Cronicle">Cronicle</a></strong><br>High</td>
+      <td>Stored XSS on the job details page through table filters.<br><a href="https://github.com/jhuckaby/Cronicle/security/advisories/GHSA-f4m8-9w4j-343p">GHSA-f4m8-9w4j-343p</a></td>
+    </tr>
   </tbody>
 </table>
 
