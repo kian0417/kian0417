@@ -123,6 +123,10 @@ I’m one of several reporters on the Hono, Fastify, MQTT.js, sanitize-html, and
       <td>Treated <code>0</code> as a valid value when importing many-to-many relationships.</td>
     </tr>
     <tr>
+      <td><strong><a href="https://github.com/symfony/symfony">Symfony</a></strong><br><a href="https://github.com/symfony/symfony/pull/70282">#70282</a></td>
+      <td>Made the Messenger Redis transport claim abandoned messages that were stuck behind messages still being handled.</td>
+    </tr>
+    <tr>
       <td><strong><a href="https://github.com/symfony/symfony">Symfony</a></strong><br><a href="https://github.com/symfony/symfony/pull/69368">#69368</a></td>
       <td>Backported an ObjectMapper fix to 7.4 for self-references that map to a different class.</td>
     </tr>
