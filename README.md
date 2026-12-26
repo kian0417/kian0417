@@ -66,6 +66,10 @@ I contribute bug fixes, regression tests, and security reports to open-source pr
       <td><strong><a href="https://github.com/jhuckaby/Cronicle">Cronicle</a></strong><br>High</td>
       <td>Stored XSS on the job details page through table filters.<br><a href="https://github.com/jhuckaby/Cronicle/security/advisories/GHSA-f4m8-9w4j-343p">GHSA-f4m8-9w4j-343p</a></td>
     </tr>
+    <tr>
+      <td><strong><a href="https://github.com/ellite/Wallos">Wallos</a></strong><br>Moderate</td>
+      <td>A stolen session could change the email and take over the account.<br><a href="https://github.com/ellite/Wallos/security/advisories/GHSA-8c82-96r6-c3p4">GHSA-8c82-96r6-c3p4</a></td>
+    </tr>
   </tbody>
 </table>
 
