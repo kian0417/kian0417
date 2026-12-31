@@ -74,6 +74,10 @@ I contribute bug fixes, regression tests, and security reports to open-source pr
       <td><strong><a href="https://github.com/langroid/langroid">langroid</a></strong><br>High</td>
       <td>The first fix for unsafe pandas expressions could be bypassed.<br><a href="https://github.com/langroid/langroid/security/advisories/GHSA-8rx2-q5mm-83f6">GHSA-8rx2-q5mm-83f6</a></td>
     </tr>
+    <tr>
+      <td><strong><a href="https://github.com/ronf/asyncssh">AsyncSSH</a></strong><br>High</td>
+      <td>Long symlink paths could escape an SFTP chroot or download directory.<br><a href="https://github.com/ronf/asyncssh/security/advisories/GHSA-4h7v-887r-q36m">GHSA-4h7v-887r-q36m</a></td>
+    </tr>
   </tbody>
 </table>
 
