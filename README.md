@@ -78,6 +78,10 @@ I contribute bug fixes, regression tests, and security reports to open-source pr
       <td><strong><a href="https://github.com/ronf/asyncssh">AsyncSSH</a></strong><br>High</td>
       <td>Long symlink paths could escape an SFTP chroot or download directory.<br><a href="https://github.com/ronf/asyncssh/security/advisories/GHSA-4h7v-887r-q36m">GHSA-4h7v-887r-q36m</a></td>
     </tr>
+    <tr>
+      <td><strong><a href="https://github.com/MagicMirrorOrg/MagicMirror">MagicMirror</a></strong><br>Moderate</td>
+      <td>Path variants could bypass the block on raw config files.<br><a href="https://github.com/MagicMirrorOrg/MagicMirror/security/advisories/GHSA-xf87-5rh3-8wj9">GHSA-xf87-5rh3-8wj9</a></td>
+    </tr>
   </tbody>
 </table>
 
