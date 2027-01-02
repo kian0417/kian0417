@@ -84,12 +84,12 @@ I contribute bug fixes, regression tests, and security reports to open-source pr
     </tr>
     <tr>
       <td><strong><a href="https://github.com/sdkman/sdkman-cli">SDKMAN!</a></strong><br>High</td>
-      <td>Untrusted projects could run code through <code>.sdkmanrc</code> versions (one of six reporters).<br><a href="https://github.com/sdkman/sdkman-cli/security/advisories/GHSA-q78g-4225-w34f">GHSA-q78g-4225-w34f</a></td>
+      <td>Untrusted projects could run code through <code>.sdkmanrc</code> versions.<br><a href="https://github.com/sdkman/sdkman-cli/security/advisories/GHSA-q78g-4225-w34f">GHSA-q78g-4225-w34f</a></td>
     </tr>
   </tbody>
 </table>
 
-I’m one of several reporters on the Hono, Fastify, MQTT.js, sanitize-html, and Starlette advisories. For MQTT.js, I reported the truncated property. Others had already reported the duplicate.
+I’m one of several reporters on the Hono, Fastify, MQTT.js, sanitize-html, Starlette, and SDKMAN! advisories. For MQTT.js, I reported the truncated property. Others had already reported the duplicate.
 
 ### Merged security fixes
 
