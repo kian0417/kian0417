@@ -82,6 +82,10 @@ I contribute bug fixes, regression tests, and security reports to open-source pr
       <td><strong><a href="https://github.com/MagicMirrorOrg/MagicMirror">MagicMirror</a></strong><br>Moderate</td>
       <td>Path variants could bypass the block on raw config files.<br><a href="https://github.com/MagicMirrorOrg/MagicMirror/security/advisories/GHSA-xf87-5rh3-8wj9">GHSA-xf87-5rh3-8wj9</a></td>
     </tr>
+    <tr>
+      <td><strong><a href="https://github.com/sdkman/sdkman-cli">SDKMAN!</a></strong><br>High</td>
+      <td>Untrusted projects could run code through <code>.sdkmanrc</code> versions (one of six reporters).<br><a href="https://github.com/sdkman/sdkman-cli/security/advisories/GHSA-q78g-4225-w34f">GHSA-q78g-4225-w34f</a></td>
+    </tr>
   </tbody>
 </table>
 
